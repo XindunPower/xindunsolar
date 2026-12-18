@@ -138,18 +138,25 @@ class WPClient:
 
     def upload_media(self, path: Path, alt: str, title: str) -> dict:
         last_err = ""
+        r = None
         for attempt in range(6):
             data = path.read_bytes()
-            r = self.s.post(
-                f"{WP}/wp-json/wp/v2/media",
-                headers={
-                    "Content-Disposition": f'attachment; filename="{path.name}"',
-                    "Content-Type": "image/jpeg",
-                    "X-WP-Nonce": self.nonce,
-                },
-                data=data,
-                timeout=120,
-            )
+            try:
+                r = self.s.post(
+                    f"{WP}/wp-json/wp/v2/media",
+                    headers={
+                        "Content-Disposition": f'attachment; filename="{path.name}"',
+                        "Content-Type": "image/jpeg",
+                        "X-WP-Nonce": self.nonce,
+                    },
+                    data=data,
+                    timeout=120,
+                )
+            except requests.RequestException as exc:
+                last_err = str(exc)
+                print(f"[wp] media upload retry {attempt + 1}/6: {last_err[:160]}", flush=True)
+                time.sleep(3 * (attempt + 1))
+                continue
             if r.status_code < 400:
                 break
             last_err = f"{r.status_code}: {r.text[:400]}"
@@ -158,6 +165,8 @@ class WPClient:
             print(f"[wp] media upload retry {attempt + 1}/6: {last_err[:160]}", flush=True)
             time.sleep(3 * (attempt + 1))
         else:
+            raise RuntimeError(f"media upload failed {last_err}")
+        if r is None or r.status_code >= 400:
             raise RuntimeError(f"media upload failed {last_err}")
 
         media = r.json()
@@ -186,12 +195,18 @@ class WPClient:
             "featured_media": featured_media,
         }
         for attempt in range(6):
-            r = self.s.post(
-                f"{WP}/wp-json/wp/v2/posts",
-                headers={"X-WP-Nonce": self.nonce},
-                json=payload,
-                timeout=120,
-            )
+            try:
+                r = self.s.post(
+                    f"{WP}/wp-json/wp/v2/posts",
+                    headers={"X-WP-Nonce": self.nonce},
+                    json=payload,
+                    timeout=120,
+                )
+            except requests.RequestException as exc:
+                last_err = str(exc)
+                print(f"[wp] create post retry {attempt + 1}/6: {last_err[:160]}", flush=True)
+                time.sleep(3 * (attempt + 1))
+                continue
             if r.status_code < 400:
                 post = r.json()
                 cats = post.get("categories") or []
