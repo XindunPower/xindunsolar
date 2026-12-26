@@ -1,0 +1,61 @@
+{
+  "page": 2,
+  "note": "page 1 completed 2026-12-26; next pending page is 2. Listing page 1 is https://www.xindun-power.com/news/index.html (news/1.html returns 404).",
+  "last_completed_page": 1,
+  "last_run": {
+    "date": "2026-12-26",
+    "source": "https://www.xindun-power.com/news/index.html",
+    "published": [
+      {
+        "title_en": "Is Battery Necessary for Inverter?",
+        "title_pt": "A bateria é necessária para o inversor?",
+        "url": "https://www.xindun-power.com/faq/is-battery-necessary-for-inverter.html",
+        "status": "published",
+        "published_url": "https://www.xindunsolar.com/a-bateria-e-necessaria-para-o-inversor.html",
+        "post_id": 23729,
+        "portugues_tag": true,
+        "category_id": 122
+      },
+      {
+        "title_en": "What Can a 3kW 24V Off Grid Hybrid Solar Inverter Run?",
+        "title_pt": "O que um inversor solar híbrido off-grid 3kW 24V pode alimentar?",
+        "url": "https://www.xindun-power.com/faq/what-can-a-3kw-24v-off-grid-hybrid-solar-inverter-run.html",
+        "status": "published",
+        "published_url": "https://www.xindunsolar.com/o-que-um-inversor-solar-hibrido-off-grid-3kw-24v-pode-alimentar.html",
+        "post_id": 23742,
+        "portugues_tag": true,
+        "category_id": 122
+      },
+      {
+        "title_en": "Can Off Grid Inverter Power Appliances Directly?",
+        "title_pt": "O inversor off-grid pode alimentar aparelhos diretamente?",
+        "url": "https://www.xindun-power.com/faq/can-off-grid-inverter-power-appliances-directly.html",
+        "status": "published",
+        "published_url": "https://www.xindunsolar.com/o-inversor-off-grid-pode-alimentar-aparelhos-diretamente.html",
+        "post_id": 23745,
+        "portugues_tag": true,
+        "category_id": 122
+      },
+      {
+        "title_en": "Can an Inverter Be Too Big and How to Choose the Right Size?",
+        "title_pt": "Um inversor pode ser grande demais e como escolher o tamanho certo?",
+        "url": "https://www.xindun-power.com/faq/can-an-inverter-be-too-big-and-how-to-choose-the-right-size.html",
+        "status": "published",
+        "published_url": "https://www.xindunsolar.com/um-inversor-pode-ser-grande-demais-e-como-escolher-o-tamanho-certo.html",
+        "post_id": 23748,
+        "portugues_tag": true,
+        "category_id": 122
+      },
+      {
+        "title_en": "How to Match PV Power with Inverter Max PV Input Power?",
+        "title_pt": "Como combinar a potência FV com a potência máxima de entrada FV do inversor?",
+        "url": "https://www.xindun-power.com/faq/how-to-match-pv-power-with-inverter-max-pv-input-power.html",
+        "status": "published",
+        "published_url": "https://www.xindunsolar.com/como-combinar-a-potencia-fv-com-a-potencia-maxima-de-entrada-fv-do-inversor.html",
+        "post_id": 23751,
+        "portugues_tag": true,
+        "category_id": 122
+      }
+    ]
+  }
+}
