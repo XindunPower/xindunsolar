@@ -1,0 +1,68 @@
+{
+  "page": 2,
+  "note": "page 1 completed 2026-12-26; next pending page is 2. Listing page 1 is https://www.xindun-power.com/news/index.html (news/1.html returns 404).",
+  "last_completed_page": 1,
+  "published_source_urls": [
+    "https://www.xindun-power.com/faq/is-battery-necessary-for-inverter.html",
+    "https://www.xindun-power.com/faq/what-can-a-3kw-24v-off-grid-hybrid-solar-inverter-run.html",
+    "https://www.xindun-power.com/faq/can-off-grid-inverter-power-appliances-directly.html",
+    "https://www.xindun-power.com/faq/can-an-inverter-be-too-big-and-how-to-choose-the-right-size.html",
+    "https://www.xindun-power.com/faq/how-to-match-pv-power-with-inverter-max-pv-input-power.html"
+  ],
+  "last_run": {
+    "date": "2026-12-26",
+    "source": "https://www.xindun-power.com/news/index.html",
+    "published": [
+      {
+        "title_en": "Is Battery Necessary for Inverter?",
+        "title_ko": "인버터에 배터리가 필요할까요?",
+        "url": "https://www.xindun-power.com/faq/is-battery-necessary-for-inverter.html",
+        "status": "published",
+        "published_url": "https://www.xindunsolar.com/%ec%9d%b8%eb%b2%84%ed%84%b0%ec%97%90-%eb%b0%b0%ed%84%b0%eb%a6%ac%ea%b0%80-%ed%95%84%ec%9a%94%ed%95%a0%ea%b9%8c%ec%9a%94.html",
+        "post_id": 23762,
+        "hangugeo_tag": true,
+        "category_id": 124
+      },
+      {
+        "title_en": "What Can a 3kW 24V Off Grid Hybrid Solar Inverter Run?",
+        "title_ko": "3kW 24V 오프그리드 하이브리드 태양광 인버터는 무엇을 구동할 수 있을까요?",
+        "url": "https://www.xindun-power.com/faq/what-can-a-3kw-24v-off-grid-hybrid-solar-inverter-run.html",
+        "status": "published",
+        "published_url": "https://www.xindunsolar.com/3kw-24v-%ec%98%a4%ed%94%84%ea%b7%b8%eb%a6%ac%eb%93%9c-%ed%95%98%ec%9d%b4%eb%b8%8c%eb%a6%ac%eb%93%9c-%ed%83%9c%ec%96%91%ea%b4%91-%ec%9d%b8%eb%b2%84%ed%84%b0%eb%8a%94-%eb%ac%b4%ec%97%87%ec%9d%84.html",
+        "post_id": 23774,
+        "hangugeo_tag": true,
+        "category_id": 124
+      },
+      {
+        "title_en": "Can Off Grid Inverter Power Appliances Directly?",
+        "title_ko": "오프그리드 인버터는 가전제품을 직접 구동할 수 있을까요?",
+        "url": "https://www.xindun-power.com/faq/can-off-grid-inverter-power-appliances-directly.html",
+        "status": "published",
+        "published_url": "https://www.xindunsolar.com/%ec%98%a4%ed%94%84%ea%b7%b8%eb%a6%ac%eb%93%9c-%ec%9d%b8%eb%b2%84%ed%84%b0%eb%8a%94-%ea%b0%80%ec%a0%84%ec%a0%9c%ed%92%88%ec%9d%84-%ec%a7%81%ec%a0%91-%ea%b5%ac%eb%8f%99%ed%95%a0-%ec%88%98-%ec%9e%88.html",
+        "post_id": 23777,
+        "hangugeo_tag": true,
+        "category_id": 124
+      },
+      {
+        "title_en": "Can an Inverter Be Too Big and How to Choose the Right Size?",
+        "title_ko": "인버터가 너무 클 수 있을까요? 적정 용량은 어떻게 고를까요?",
+        "url": "https://www.xindun-power.com/faq/can-an-inverter-be-too-big-and-how-to-choose-the-right-size.html",
+        "status": "published",
+        "published_url": "https://www.xindunsolar.com/%ec%9d%b8%eb%b2%84%ed%84%b0%ea%b0%80-%eb%84%88%eb%ac%b4-%ed%81%b4-%ec%88%98-%ec%9e%88%ec%9d%84%ea%b9%8c%ec%9a%94-%ec%a0%81%ec%a0%95-%ec%9a%a9%eb%9f%89%ec%9d%80-%ec%96%b4%eb%96%bb%ea%b2%8c-%ea%b3%a0.html",
+        "post_id": 23780,
+        "hangugeo_tag": true,
+        "category_id": 124
+      },
+      {
+        "title_en": "How to Match PV Power with Inverter Max PV Input Power?",
+        "title_ko": "PV 전력을 인버터 최대 PV 입력 전력에 어떻게 맞출까요?",
+        "url": "https://www.xindun-power.com/faq/how-to-match-pv-power-with-inverter-max-pv-input-power.html",
+        "status": "published",
+        "published_url": "https://www.xindunsolar.com/pv-%ec%a0%84%eb%a0%a5%ec%9d%84-%ec%9d%b8%eb%b2%84%ed%84%b0-%ec%b5%9c%eb%8c%80-pv-%ec%9e%85%eb%a0%a5-%ec%a0%84%eb%a0%a5%ec%97%90-%ec%96%b4%eb%96%bb%ea%b2%8c-%eb%a7%9e%ec%b6%9c%ea%b9%8c%ec%9a%94.html",
+        "post_id": 23783,
+        "hangugeo_tag": true,
+        "category_id": 124
+      }
+    ]
+  }
+}

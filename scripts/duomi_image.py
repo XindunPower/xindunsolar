@@ -183,7 +183,27 @@ def main() -> None:
         return
 
     # A stale snapshot must not spend Duomi credits on a page main already finished.
-    # Only Russian prompts are gated here so Spanish/French runs are unchanged.
+    # Language-specific gates so concurrent Portuguese/Japanese/Russian runs stay unchanged.
+    if "to Korean" in args.prompt or "韩语" in args.prompt or "한국어" in args.prompt:
+        from sync_news_progress import ensure_current, remote_progress
+
+        try:
+            remote = remote_progress("progress_ko.json")
+            updated = ensure_current(("progress_ko.json",)) if remote is not None else []
+        except Exception as exc:  # noqa: BLE001
+            print(
+                f"Error: refusing Duomi call because origin/main progress could not be checked: {exc}",
+                file=sys.stderr,
+            )
+            sys.exit(1)
+        if updated:
+            print(
+                "Error: origin/main progress_ko.json is ahead of this snapshot. "
+                "No Duomi request was sent. Re-read progress_ko.json and continue from its page.",
+                file=sys.stderr,
+            )
+            sys.exit(3)
+
     if "to Russian" in args.prompt or "俄语" in args.prompt:
         from sync_news_progress import ensure_current
 
